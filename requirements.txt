@@ -1,0 +1,2 @@
+requests>=2.31.0
+pydantic[email]>=2.5.0
