@@ -32,7 +32,6 @@ Instead of generic HTTP errors, this SDK parses DAFF-specific error codes into P
 
 ## 📂 Project Structure
 
-```text
 .
 ├── main.py                 # CLI Demo Script (Entry Point)
 ├── requirements.txt        # Project dependencies
@@ -142,4 +141,5 @@ python main.py
 ## 📜 License
 
 This project is provided as open-source software. Please ensure you comply with the DAFF Terms of Service when connecting to the live COLS environment.
+
 ```
